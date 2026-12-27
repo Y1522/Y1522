@@ -1,0 +1,46 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive terminal profile.json summary for Youssef Sayed">
+  <title>Terminal — profile.json</title>
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0a1128"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#915eff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00abfa" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="0" y="0" width="1200" height="320" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect width="1200" height="320" fill="url(#termBg)"/>
+    <!-- Title bar -->
+    <rect width="1200" height="44" fill="#0f1735"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#94a3ff" stroke-opacity="0.16"/>
+    <!-- Window dots -->
+    <circle cx="26" cy="22" r="6" fill="#ff5f56"/>
+    <circle cx="48" cy="22" r="6" fill="#ffbd2e"/>
+    <circle cx="70" cy="22" r="6" fill="#27c93f"/>
+    <text x="600" y="27" text-anchor="middle" fill="#94a3ff" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+      youssef@alexandria — ~/Y1522/profile.json — bash
+    </text>
+    <!-- Live pill -->
+    <rect x="1082" y="12" width="96" height="20" rx="10" fill="#071f27" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <circle cx="1096" cy="22" r="3.2" fill="#2dd4bf">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1136" y="26" text-anchor="middle" fill="#99f6e4" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">ONLINE</text>
+
+    <!-- Terminal code lines -->
+    <text x="48" y="78" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#2dd4bf">youssef@alexandria</tspan><tspan fill="#94a3ff">:~$ </tspan><tspan fill="#eef2ff">cat profile.json</tspan></text><text x="48" y="101" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#94a3ff">{</tspan></text><text x="48" y="124" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#7dd3fc">  &quot;name&quot;</tspan><tspan fill="#94a3ff">: </tspan><tspan fill="#fde68a">&quot;Youssef Sayed (@Y1522)&quot;,</tspan></text><text x="48" y="147" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#7dd3fc">  &quot;education&quot;</tspan><tspan fill="#94a3ff">: </tspan><tspan fill="#fde68a">&quot;Faculty of Computers &amp; Data Science — Alexandria University (2024–Present)&quot;,</tspan></text><text x="48" y="170" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#7dd3fc">  &quot;training&quot;</tspan><tspan fill="#94a3ff">: </tspan><tspan fill="#fde68a">&quot;Big Data Intern @ NTI — Hadoop, Spark &amp; Distributed Analytics&quot;,</tspan></text><text x="48" y="193" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#7dd3fc">  &quot;roles&quot;</tspan><tspan fill="#94a3ff">: </tspan><tspan fill="#c4b5fd">[&quot;Events Specialist @ BA PSC&quot;, &quot;Robotics Instructor @ Innov Academy&quot;, &quot;IT/AV @ Icom Group&quot;],</tspan></text><text x="48" y="216" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#7dd3fc">  &quot;judging&quot;</tspan><tspan fill="#94a3ff">: </tspan><tspan fill="#fde68a">&quot;MRC · OREC · Guins Cup · RoboCup | Mentor @ FLL &amp; Robofest&quot;,</tspan></text><text x="48" y="239" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#7dd3fc">  &quot;motto&quot;</tspan><tspan fill="#94a3ff">: </tspan><tspan fill="#6ee7b7">&quot;Strong fundamentals × creative engineering → real-world impact.&quot;</tspan></text><text x="48" y="262" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#94a3ff">}</tspan></text>
+
+    <!-- Blinking prompt cursor at bottom (inline tspan guarantees exact alignment) -->
+    <text x="48" y="294" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="14.5" xml:space="preserve"><tspan fill="#2dd4bf">youssef@alexandria</tspan><tspan fill="#94a3ff">:~$ </tspan><tspan fill="#cbd5e1">./explore --interactive </tspan><tspan fill="#00abfa">▋<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.05s" repeatCount="indefinite"/></tspan></text>
+
+    <!-- Border -->
+    <rect x="1" y="1" width="1198" height="318" rx="17" stroke="url(#termBorder)" stroke-width="1.4"/>
+  </g>
+</svg>

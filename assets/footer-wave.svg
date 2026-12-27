@@ -1,0 +1,73 @@
+<svg width="1200" height="128" viewBox="0 0 1200 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated cosmic footer wave">
+  <title>Cosmic Footer</title>
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0a1128"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#915eff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00abfa" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#915eff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00abfa" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="fClip"><rect width="1200" height="128" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="128" fill="url(#fBg)"/>
+    <circle cx="487.5" cy="27.2" r="1.0" fill="#c7d2fe" opacity="0.18"><animate attributeName="opacity" values="0.18;0.78;0.18" dur="3.3s" begin="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="816.0" cy="52.9" r="1.8" fill="#d8b4fe" opacity="0.26"><animate attributeName="opacity" values="0.26;0.91;0.26" dur="3.2s" begin="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="937.9" cy="74.5" r="1.0" fill="#c7d2fe" opacity="0.25"><animate attributeName="opacity" values="0.25;0.68;0.25" dur="4.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="853.9" cy="63.5" r="0.8" fill="#d8b4fe" opacity="0.25"><animate attributeName="opacity" values="0.25;0.79;0.25" dur="3.6s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="438.9" cy="82.9" r="0.8" fill="#d8b4fe" opacity="0.23"><animate attributeName="opacity" values="0.23;0.67;0.23" dur="4.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="165.4" cy="84.4" r="1.0" fill="#d8b4fe" opacity="0.34"><animate attributeName="opacity" values="0.34;0.87;0.34" dur="4.7s" begin="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="57.4" cy="13.8" r="1.5" fill="#d8b4fe" opacity="0.14"><animate attributeName="opacity" values="0.14;0.75;0.14" dur="2.7s" begin="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="20.6" cy="37.1" r="1.8" fill="#d8b4fe" opacity="0.13"><animate attributeName="opacity" values="0.13;0.72;0.13" dur="3.2s" begin="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="315.9" cy="42.7" r="1.0" fill="#7dd3fc" opacity="0.13"><animate attributeName="opacity" values="0.13;0.89;0.13" dur="6.0s" begin="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="855.9" cy="71.2" r="1.0" fill="#d8b4fe" opacity="0.19"><animate attributeName="opacity" values="0.19;0.98;0.19" dur="2.9s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="494.4" cy="82.2" r="1.8" fill="#7dd3fc" opacity="0.31"><animate attributeName="opacity" values="0.31;0.69;0.31" dur="5.3s" begin="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="977.8" cy="26.1" r="0.8" fill="#7dd3fc" opacity="0.20"><animate attributeName="opacity" values="0.20;0.77;0.20" dur="2.4s" begin="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="408.7" cy="73.7" r="1.5" fill="#d8b4fe" opacity="0.16"><animate attributeName="opacity" values="0.16;0.66;0.16" dur="5.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="451.2" cy="77.1" r="1.5" fill="#c7d2fe" opacity="0.27"><animate attributeName="opacity" values="0.27;0.75;0.27" dur="3.6s" begin="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="1038.6" cy="66.8" r="1.0" fill="#c7d2fe" opacity="0.34"><animate attributeName="opacity" values="0.34;0.94;0.34" dur="3.9s" begin="2.0s" repeatCount="indefinite"/></circle>
+    <circle cx="507.5" cy="81.0" r="0.8" fill="#7dd3fc" opacity="0.30"><animate attributeName="opacity" values="0.30;0.83;0.30" dur="5.8s" begin="3.9s" repeatCount="indefinite"/></circle>
+    <circle cx="1103.8" cy="31.5" r="1.2" fill="#d8b4fe" opacity="0.16"><animate attributeName="opacity" values="0.16;0.78;0.16" dur="6.1s" begin="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="809.0" cy="77.6" r="1.8" fill="#d8b4fe" opacity="0.17"><animate attributeName="opacity" values="0.17;0.65;0.17" dur="3.1s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="430.4" cy="34.5" r="1.0" fill="#c7d2fe" opacity="0.22"><animate attributeName="opacity" values="0.22;0.90;0.22" dur="5.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="841.7" cy="43.0" r="1.2" fill="#d8b4fe" opacity="0.17"><animate attributeName="opacity" values="0.17;0.82;0.17" dur="2.4s" begin="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="1127.3" cy="86.4" r="1.0" fill="#d8b4fe" opacity="0.32"><animate attributeName="opacity" values="0.32;0.79;0.32" dur="5.9s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="670.8" cy="59.6" r="1.8" fill="#7dd3fc" opacity="0.14"><animate attributeName="opacity" values="0.14;0.75;0.14" dur="3.2s" begin="0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="694.4" cy="85.0" r="1.5" fill="#7dd3fc" opacity="0.34"><animate attributeName="opacity" values="0.34;0.84;0.34" dur="3.8s" begin="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="359.9" cy="69.5" r="1.5" fill="#d8b4fe" opacity="0.20"><animate attributeName="opacity" values="0.20;0.94;0.20" dur="5.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1070.9" cy="78.0" r="1.5" fill="#d8b4fe" opacity="0.20"><animate attributeName="opacity" values="0.20;0.72;0.20" dur="4.5s" begin="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="556.8" cy="76.2" r="1.5" fill="#c7d2fe" opacity="0.23"><animate attributeName="opacity" values="0.23;0.94;0.23" dur="5.5s" begin="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1056.2" cy="48.2" r="1.0" fill="#eef2ff" opacity="0.24"><animate attributeName="opacity" values="0.24;0.69;0.24" dur="4.4s" begin="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="947.2" cy="17.5" r="0.8" fill="#7dd3fc" opacity="0.22"><animate attributeName="opacity" values="0.22;0.70;0.22" dur="4.8s" begin="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="703.3" cy="15.6" r="0.8" fill="#eef2ff" opacity="0.29"><animate attributeName="opacity" values="0.29;0.70;0.29" dur="3.7s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="528.6" cy="64.9" r="1.5" fill="#c7d2fe" opacity="0.16"><animate attributeName="opacity" values="0.16;0.74;0.16" dur="5.5s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <path d="M0,74 C220,38 420,104 650,68 C880,32 1040,94 1200,62 L1200,128 L0,128 Z" fill="url(#wave2)">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,74 C220,38 420,104 650,68 C880,32 1040,94 1200,62 L1200,128 L0,128 Z;
+                M0,62 C240,98 440,36 660,78 C880,112 1060,40 1200,72 L1200,128 L0,128 Z;
+                M0,74 C220,38 420,104 650,68 C880,32 1040,94 1200,62 L1200,128 L0,128 Z"/>
+    </path>
+    <path d="M0,88 C260,56 460,112 720,82 C960,52 1090,102 1200,80 L1200,128 L0,128 Z" fill="url(#wave1)">
+      <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
+        values="M0,88 C260,56 460,112 720,82 C960,52 1090,102 1200,80 L1200,128 L0,128 Z;
+                M0,76 C240,110 470,58 720,94 C960,118 1090,62 1200,86 L1200,128 L0,128 Z;
+                M0,88 C260,56 460,112 720,82 C960,52 1090,102 1200,80 L1200,128 L0,128 Z"/>
+    </path>
+    <text x="600" y="46" text-anchor="middle" fill="#e2e8f0" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="16" font-weight="600">
+      Built with curiosity in Alexandria, Egypt — let's create something meaningful together.
+    </text>
+    <rect x="425" y="94" width="350" height="22" rx="11" fill="#050816" fill-opacity="0.58"/>
+    <text x="600" y="109" text-anchor="middle" fill="#eef2ff" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700">
+      github.com/Y1522  ·  youssefcv1-1.vercel.app
+    </text>
+    <rect x="1" y="1" width="1198" height="126" rx="19" stroke="#94a3ff" stroke-opacity="0.18" stroke-width="1.2"/>
+  </g>
+</svg>
