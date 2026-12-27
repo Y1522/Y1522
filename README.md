@@ -17,16 +17,16 @@
 <!-- Dynamic Profile Action & Status Badges -->
 <p>
   <a href="https://youssefcv1-1.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-050816?style=for-the-badge&amp;logo=vercel&amp;logoColor=00abfa&amp;labelColor=0d1430" alt="Live Portfolio" />
+    <img src="./assets/badges/live-portfolio.svg" alt="Live Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/youssef-sayed-1459362b6">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+    <img src="./assets/badges/linkedin.svg" alt="LinkedIn" />
   </a>
   <a href="mailto:youssefssayed5@gmail.com?subject=Hey%20Youssef!%20Let's%20Collaborate">
-    <img src="https://img.shields.io/badge/EMAIL_ME-915EFF?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Youssef" />
+    <img src="./assets/badges/email-me.svg" alt="Email Youssef" />
   </a>
   <a href="https://github.com/Y1522?tab=followers">
-    <img src="https://img.shields.io/github/followers/Y1522?label=FOLLOW&amp;style=for-the-badge&amp;color=2dd4bf&amp;labelColor=0d1430&amp;logo=github" alt="GitHub Followers" />
+    <img src="./assets/badges/follow-github.svg" alt="GitHub Followers" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Y1522&amp;style=for-the-badge&amp;color=915eff&amp;label=VIEWS&amp;labelColor=0d1430" alt="Profile Views" />
 </p>
@@ -101,7 +101,7 @@
 
 > **Robo:** Check out [**Science_Festivity-25**](https://github.com/Y1522/Science_Festivity-25) — an interactive digital village celebrating Arab scientists of the Golden Age of Islam!
 >
-> - Built with **TypeScript, Three.js / WebGL, and PL/pgSQL**
+> - Built with **React 19, TypeScript, Three.js (R3F), Tailwind CSS 4 &amp; Supabase**
 > - Includes **immersive 3D visuals**, **educational games**, an **AI assistant**, an **interactive map**, and **multilingual support**
 > - Live demo: [science-festivity-25.vercel.app ↗](https://science-festivity-25.vercel.app)
 
@@ -180,7 +180,7 @@
 
 | Project | Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Science_Festivity-25](https://github.com/Y1522/Science_Festivity-25)** | Interactive digital village celebrating Arab Golden Age scientists with 3D scenes, educational games, AI assistant, map &amp; multilingual UI | `TypeScript` `Three.js` `WebGL` `PL/pgSQL` | [Repo](https://github.com/Y1522/Science_Festivity-25) · [Live ↗](https://science-festivity-25.vercel.app) |
+| **[Science_Festivity-25](https://github.com/Y1522/Science_Festivity-25)** | Interactive digital village celebrating Arab Golden Age scientists with 3D scenes, educational games, AI assistant, map &amp; multilingual UI | `React 19` `TypeScript` `Three.js` `Supabase` | [Repo](https://github.com/Y1522/Science_Festivity-25) · [Live ↗](https://science-festivity-25.vercel.app) |
 | **[YoussefPortfolio](https://github.com/Y1522/YoussefPortfolio)** | Deep-space glassmorphic 3D portfolio featuring animated starfield, filterable projects, **Robo** chatbot &amp; 3D **Beary** companion | `React 18` `Three.js` `Framer Motion` | [Repo](https://github.com/Y1522/YoussefPortfolio) · [Live ↗](https://youssefcv1-1.vercel.app) |
 
 </details>
@@ -227,19 +227,19 @@
   <tr>
     <td align="center" width="33%">
       <a href="https://science-festivity-25.vercel.app">
-        <img src="https://img.shields.io/badge/SCIENCE_FESTIVITY_'25-915EFF?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white" alt="Science Festivity 25" />
+        <img src="./assets/badges/arcade-science.svg" alt="Science Festivity 25" />
       </a>
       <br/><sub>3D Golden Age Village &amp; AI Guide</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://geocentric-universe.vercel.app">
-        <img src="https://img.shields.io/badge/GEOCENTRIC_UNIVERSE-00ABFA?style=for-the-badge&amp;logo=safari&amp;logoColor=white" alt="Geocentric Universe" />
+        <img src="./assets/badges/arcade-geocentric.svg" alt="Geocentric Universe" />
       </a>
       <br/><sub>Orbital Visualizer &amp; Timing Game</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://fireworks-delta.vercel.app">
-        <img src="https://img.shields.io/badge/FIREWORKS_LAB-2DD4BF?style=for-the-badge&amp;logo=sparkles&amp;logoColor=050816" alt="Fireworks Lab" />
+        <img src="./assets/badges/arcade-fireworks.svg" alt="Fireworks Lab" />
       </a>
       <br/><sub>Physics Canvas w/ 11 Shell Types</sub>
     </td>
@@ -247,19 +247,19 @@
   <tr>
     <td align="center" width="33%">
       <a href="https://weather-pulse-data-science.vercel.app">
-        <img src="https://img.shields.io/badge/WEATHER_PULSE-0284C7?style=for-the-badge&amp;logo=icloud&amp;logoColor=white" alt="WeatherPulse" />
+        <img src="./assets/badges/arcade-weather.svg" alt="WeatherPulse" />
       </a>
       <br/><sub>NOAA Analytics &amp; ML Dashboard</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://pingpong-game-gules.vercel.app">
-        <img src="https://img.shields.io/badge/PING_PONG-F472B6?style=for-the-badge&amp;logo=gamepad&amp;logoColor=white" alt="Ping Pong Game" />
+        <img src="./assets/badges/arcade-pingpong.svg" alt="Ping Pong Game" />
       </a>
       <br/><sub>Classic Paddle vs AI Match</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://pomodoro-timer-one-snowy.vercel.app">
-        <img src="https://img.shields.io/badge/POMODORO_TIMER-6366F1?style=for-the-badge&amp;logo=clockify&amp;logoColor=white" alt="Pomodoro Timer" />
+        <img src="./assets/badges/arcade-pomodoro.svg" alt="Pomodoro Timer" />
       </a>
       <br/><sub>Deep-Work Focus Companion</sub>
     </td>
@@ -414,16 +414,16 @@ AI / ML & Robotics        ████████████████░░
 
 <p>
   <a href="https://youssefcv1-1.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-youssefcv1--1.vercel.app-050816?style=for-the-badge&amp;logo=vercel&amp;logoColor=00abfa" alt="Portfolio" />
+    <img src="./assets/badges/connect-portfolio.svg" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/youssef-sayed-1459362b6">
-    <img src="https://img.shields.io/badge/LinkedIn-Youssef_Sayed-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+    <img src="./assets/badges/connect-linkedin.svg" alt="LinkedIn" />
   </a>
   <a href="mailto:youssefssayed5@gmail.com?subject=Hello%20from%20GitHub!">
-    <img src="https://img.shields.io/badge/Email-youssefssayed5%40gmail.com-915EFF?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
+    <img src="./assets/badges/connect-email.svg" alt="Email" />
   </a>
   <a href="https://www.facebook.com/profile.php?id=100046510189783">
-    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" />
+    <img src="./assets/badges/connect-facebook.svg" alt="Facebook" />
   </a>
 </p>
 
